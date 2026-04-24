@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NYN Website Demo</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <h1>NYN Demo</h1>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="#events">Events</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <section
+      class="hero"
+      style="
+        background-image: url(&quot;https://images.unsplash.com/photo-1522202176988-66273c2fd55f&quot;);
+        background-size: cover;
+        color: white;
+      "
+    >
+      <h2>Empowering Nigerian Youths in the Netherlands</h2>
+      <p>Connecting, supporting, and building opportunities together.</p>
+      <a href="#events" class="btn">View Events</a>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section">
+      <h2>About NYN</h2>
+      <div class="two-col">
+        <img
+          src="https://images.unsplash.com/photo-1515169067868-5387ec356754"
+          alt="community"
+        />
+        <p>
+          NYN is a community-driven organization focused on empowering Nigerian
+          youths through networking, events, and shared opportunities.
+        </p>
+      </div>
+    </section>
+
+    <!-- EVENTS -->
+    <section id="events" class="section">
+      <h2>Upcoming Events</h2>
+
+      <div class="grid">
+        <div class="card">
+          <img
+            src="https://images.unsplash.com/photo-1511578314322-379afb476865"
+          />
+          <h3>Networking Night</h3>
+          <p>Date: June 10</p>
+          <button onclick="registerEvent('Networking Night')">Register</button>
+        </div>
+
+        <div class="card">
+          <img
+            src="https://images.unsplash.com/photo-1503428593586-e225b39bddfe"
+          />
+          <h3>Career Workshop</h3>
+          <p>Date: June 18</p>
+          <button onclick="registerEvent('Career Workshop')">Register</button>
+        </div>
+
+        <div class="card">
+          <img
+            src="https://images.unsplash.com/photo-1492724441997-5dc865305da7"
+          />
+          <h3>Community Meetup</h3>
+          <p>Date: June 25</p>
+          <button onclick="registerEvent('Community Meetup')">Register</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+      <h2>Join the NYN Community</h2>
+      <p>Become part of a growing network of ambitious youths.</p>
+      <a href="#contact" class="btn">Join Now</a>
+    </section>
+
+    <!-- CONTACT FORM -->
+    <section id="contact" class="section">
+      <h2>Contact / Join</h2>
+
+      <form id="contactForm">
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <textarea placeholder="Message"></textarea>
+        <button type="submit">Submit</button>
+      </form>
+
+      <p id="formMessage"></p>
+    </section>
+
+    <footer>
+      <p>© 2026 NYN Demo by Your Name</p>
+    </footer>
+
+    <script>
+      function registerEvent(eventName) {
+        alert("You registered for: " + eventName);
+      }
+
+      document
+        .getElementById("contactForm")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+          document.getElementById("formMessage").innerText =
+            "Form submitted successfully!";
+        });
+    </script>
+  </body>
+</html>

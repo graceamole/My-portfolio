@@ -1,0 +1,181 @@
+:root {
+  --noir: #180f14;
+  --burgundy: #6b1f3a;
+  --rose: #b06080;
+  --chalk: #f8f4f5;
+  --white: #ffffff;
+
+  --plum: #3d2030;
+  --mauve: #5c4050;
+  --mist: #9e8090;
+  --blush: #e3d8dc;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+  background: var(--noir);
+  color: var(--white);
+}
+
+.navbar a {
+  color: var(--blush);
+}
+
+body {
+  background: var(--chalk);
+  color: var(--mauve);
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  background: #0f172a;
+  color: white;
+}
+
+.navbar a {
+  color: white;
+  margin-left: 15px;
+  text-decoration: none;
+}
+
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+  background: #f4f4f4;
+}
+
+.hero h2 {
+  font-size: 2.5rem;
+}
+
+.hero p {
+  margin: 15px 0;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background: #2563eb;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+h1,
+h2,
+h3 {
+  color: var(--burgundy);
+}
+
+.btn {
+  background: var(--burgundy);
+  color: var(--white);
+  border-radius: 6px;
+}
+
+.btn:hover {
+  background: var(--rose);
+}
+
+.section {
+  padding: 60px 20px;
+  max-width: 800px;
+  margin: auto;
+}
+
+.card {
+  background: var(--white);
+  border: 1px solid var(--blush);
+  border-radius: 10px;
+}
+
+.cta {
+  background: var(--burgundy);
+  color: var(--white);
+}
+
+.card {
+  background: #f9f9f9;
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 8px;
+}
+
+.cta {
+  text-align: center;
+  padding: 60px 20px;
+  background: #2563eb;
+  color: white;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #0f172a;
+  color: white;
+}
+
+.two-col {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.two-col img {
+  width: 50%;
+  border-radius: 8px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input,
+textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button {
+  padding: 10px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.pricing {
+  border-left: 4px solid var(--rose);
+  padding: 20px;
+  background: var(--white);
+}
+.section {
+  background: var(--chalk);
+}
+
+.section:nth-child(even) {
+  background: var(--white);
+}
